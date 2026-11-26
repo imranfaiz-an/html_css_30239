@@ -1,0 +1,130 @@
+body {
+  background-color: red;
+}
+
+/* ---------- Page grid ---------- */
+.page {
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 200px 1fr 200px;
+  grid-template-rows: auto auto 140px minmax(1000px, auto) 140px;
+  min-height: 100vh;
+}
+
+.faiz {
+  grid-column: 1 / 4;
+  grid-row: 1;
+}
+.opening-section {
+  grid-column: 1 / 4;
+  grid-row: 2;
+}
+#top-ornament {
+  grid-column: 1 / 4;
+  grid-row: 3;
+}
+#left-ornament {
+  grid-column: 1;
+  grid-row: 4;
+}
+#content {
+  grid-column: 2;
+  grid-row: 4;
+}
+#right-ornament {
+  grid-column: 3;
+  grid-row: 4;
+}
+#bottom-ornament {
+  grid-column: 1 / 4;
+  grid-row: 5;
+}
+
+/* ---------- Opening section ---------- */
+.opening-section {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  padding: 20px;
+  background-color: #000;
+  border: 4px outset #ccc;
+}
+
+.side-text {
+  flex: 1;
+  color: #ffcccc;
+}
+
+.side-text p {
+  font-size: 3.4rem;
+}
+
+.opening-picture {
+  flex: 0 0 40%;
+  text-align: center;
+  background-color: #000;
+}
+
+.opening-picture img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.opening-caption {
+  color: #ffcccc;
+  font-family: serif;
+  font-size: 1.2rem;
+}
+
+/* ---------- Ornaments ---------- */
+.ornament-horizontal,
+.ornament-vertical {
+  border: 8px outset #ccc;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+#top-ornament,
+#bottom-ornament {
+  background-image: url(../images/Iranian_Tiles_1.jpg);
+  background-position: center;
+  background-size: auto 100%;
+  background-repeat: repeat-x;
+}
+
+#left-ornament {
+  background-image: url(../images/Iranian_Tiles.jpg);
+  background-position: left;
+}
+
+#right-ornament {
+  background-image: url(../images/Iranian_Tiles.jpg);
+  background-position: right;
+}
+
+/* ---------- Content ---------- */
+#content {
+  padding: 20px;
+  background-color: white;
+}
+
+h1 {
+  font-family: "Gulzar", serif;
+  text-align: center;
+}
+
+h3,
+p {
+  font-family: "Noto Nastaliq Urdu", serif;
+  text-align: center;
+  font-size: 2.8rem;
+}
+
+p {
+  font-size: 2.2rem;
+  line-height: 2; /* Nastaliq needs extra room between lines */
+}
