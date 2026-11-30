@@ -126,5 +126,5 @@ p {
 
 p {
   font-size: 2.2rem;
-  line-height: 2; /* Nastaliq needs extra room between lines */
+  line-height: 2;
 }
