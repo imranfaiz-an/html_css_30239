@@ -121,10 +121,57 @@ h3,
 p {
   font-family: "Noto Nastaliq Urdu", serif;
   text-align: center;
-  font-size: 2.8rem;
+  font-size: 2rem;
 }
 
 p {
-  font-size: 2.2rem;
+  font-size: 2rem;
   line-height: 2;
+}
+
+.side-text p {
+  font-size: 2.1rem;
+}
+
+.faiz p {
+  font-family: Times;
+  font-size: 1.4rem;
+}
+
+a {
+  text-decoration: none;
+  outline-color: transparent;
+}
+
+a:link {
+  color: #6900ff;
+}
+
+.faiz a:visited {
+  color: #ffff;
+}
+a:visited {
+  color: #00f3;
+}
+
+a:focus {
+  text-decoration: none;
+  background: #0ae498;
+  color: black;
+}
+
+a:hover {
+  text-decoration: none;
+  background: #cdfeaa;
+}
+
+a:active {
+  background: #6900ff;
+  color: #cdfeaa;
+}
+
+.side-text .translation,
+main .translation {
+  font-family: times;
+  font-size: 1.2rem;
 }
